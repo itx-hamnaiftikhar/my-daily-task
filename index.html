@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Daily Tasks</h1>
+        <p>Organize your day and complete your tasks.</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Add a New Task</h2>
+
+            <form>
+                <label for="task">Task Title:</label>
+                <input type="text" id="task"
+                placeholder="Enter your task">
+
+                <label for="date">Due Date:</label>
+                <input type="date" id="date">
+
+                <label for="priority">Priority:</label>
+                <select id="priority">
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+
+                <button type="button">Add Task</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>My Task List</h2>
+
+            <div class="filters">
+                <button type="button">All</button>
+                <button type="button">Active</button>
+                <button type="button">Completed</button>
+            </div>
+
+            <ul class="task-list">
+
+                <li>
+                    <input type="checkbox">
+                    <span>Complete Assignment</span>
+                    <span class="high">High</span>
+                    <span>2027-01-02</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox">
+                    <span>Read Programming Notes</span>
+                    <span class="medium">Medium</span>
+                    <span>2027-01-03</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox">
+                    <span>Practice HTML</span>
+                    <span class="high">High</span>
+                    <span>2027-01-04</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox" checked>
+                    <span class="completed">
+                        Organize Study Material
+                    </span>
+                    <span class="low">Low</span>
+                    <span>2027-01-05</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox">
+                    <span>Prepare Presentation</span>
+                    <span class="medium">Medium</span>
+                    <span>2027-01-06</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>My Daily Tasks - Manage Your Day Better</p>
+    </footer>
+
+</body>
+</html>
